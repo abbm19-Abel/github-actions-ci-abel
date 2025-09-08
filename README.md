@@ -19,3 +19,4 @@ Actualizando para iniciar CI
 Forzando ejecución del workflow para activar el status check.
 CORRIDA 2
 🔄 Forzando ejecución en main para registrar el status check.
+🚀 Esto es una prueba de Pull Request para validar el status check.
