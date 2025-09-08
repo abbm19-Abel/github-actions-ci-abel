@@ -18,3 +18,4 @@ Workflow actualizado para protección de rama.
 Actualizando para iniciar CI
 Forzando ejecución del workflow para activar el status check.
 CORRIDA 2
+🔄 Forzando ejecución en main para registrar el status check.
